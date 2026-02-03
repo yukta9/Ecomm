@@ -1,0 +1,17 @@
+package com.example.demo.DTOs;
+
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@NoArgsConstructor
+@AllArgsConstructor
+@Getter
+@Setter
+
+public class CreateCartDTO {
+    private Integer quantity;
+    private String user_id, product_id;
+}
